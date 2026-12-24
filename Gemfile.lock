@@ -258,7 +258,7 @@ GEM
     net-smtp (0.5.2)
       net-protocol
     net-ssh (7.3.2)
-    nio4r (2.7.5)
+    nio4r (2.8.1)
     nkf (0.3.0)
     nokogiri (1.19.7)
       mini_portile2 (~> 2.8.2)
@@ -279,7 +279,7 @@ GEM
     prettyprint (0.2.1)
     prism (2.1.0)
     public_suffix (7.1.0)
-    puma (8.2.0)
+    puma (8.2.1)
       nio4r (~> 2.0)
     racc (1.8.1)
     rack (3.2.9)
